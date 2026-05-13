@@ -1070,6 +1070,125 @@ p { margin: 0; }
 }
 
 /* =========================================================
+   Legal page (privacy.html 등 텍스트 페이지)
+   ========================================================= */
+.legal {
+  padding: 48px 0 80px;
+}
+.legal-container {
+  max-width: 760px;
+}
+.legal .section-head { margin-bottom: 32px; }
+.legal .section-head .section-sub {
+  max-width: 100%;
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.legal-article section {
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+}
+.legal-article section:first-of-type { border-top: 0; padding-top: 8px; }
+
+.legal-article h2 {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+
+.legal-article p {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin-bottom: 10px;
+}
+.legal-article p:last-child { margin-bottom: 0; }
+.legal-article p strong { color: var(--text); font-weight: 700; }
+.legal-article a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.legal-article a:hover { color: var(--accent-hover); }
+
+.legal-list {
+  list-style: disc;
+  padding-left: 22px;
+  margin: 8px 0 10px;
+  color: var(--text-muted);
+}
+.legal-list li {
+  font-size: 15px;
+  line-height: 1.75;
+  margin-bottom: 6px;
+}
+.legal-list li::marker { color: var(--accent); }
+
+.legal-table-wrap {
+  overflow-x: auto;
+  margin: 12px 0 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: var(--bg-elev-1);
+}
+.legal-table th,
+.legal-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+.legal-table thead th {
+  font-weight: 700;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.03);
+  letter-spacing: -0.01em;
+}
+.legal-table td {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+.legal-table tbody tr:last-child td { border-bottom: 0; }
+
+.legal-card {
+  margin-top: 12px;
+  padding: 20px 22px;
+  background: var(--bg-elev-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.legal-card p { margin-bottom: 6px; font-size: 14px; }
+.legal-card p:first-child {
+  font-size: 13px;
+  color: var(--text-dim);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.legal-card p:first-child strong { color: var(--accent); }
+
+.legal-meta {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--border);
+  font-size: 13px !important;
+  color: var(--text-dim) !important;
+}
+
+/* 헤더의 '← 홈으로' 버튼은 데스크탑 외에도 노출 */
+.legal-page .site-header .header-cta { display: inline-flex !important; }
+
+/* =========================================================
    Motion preferences
    ========================================================= */
 @media (prefers-reduced-motion: reduce) {
